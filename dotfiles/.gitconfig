@@ -10,8 +10,10 @@
 	last = log -1 HEAD
 	logo = log --oneline
 	logl = log --pretty=format:\"%C(auto)%h %ad [%an] : %s%d\" --date=short
+	loglt = log --pretty=format:\"%C(auto)%h %ad [%an] : %s%d\" --date=format:'%Y-%m-%d %H:%M:%S'
 	logb = log --pretty=format:\"%C(auto)%h %ad [%an] : %s%d\" --date=short --branches --graph
 	ll   = log --pretty=format:\"%C(auto)%h %ad [%an] : %s%d\" --date=short -20
+	llt   = log --pretty=format:\"%C(auto)%h %ad [%an] : %s%d\" --date=format:'%Y-%m-%d %H:%M:%S' -20
 	llb  = log --pretty=format:\"%C(auto)%h %ad [%an] : %s%d\" --date=short --branches --graph -20
 	loga = log --pretty=format:\"%C(auto)%h %ad [%an] : %s%d\" --date=short --all --graph
 	lla  = log --pretty=format:\"%C(auto)%h %ad [%an] : %s%d\" --date=short --all --graph -20
